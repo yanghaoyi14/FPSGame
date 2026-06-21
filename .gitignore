@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# C# / .NET
+.mono/
+data_*/
+mono_crash.*.json
+bin/
+obj/
+
+# Export output
+*.exe
+*.pck
+*.zip
